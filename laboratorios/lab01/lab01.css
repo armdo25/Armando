@@ -8,3 +8,13 @@
 .lectura figure img { display: block; width: 100%; height: auto; border: 1px solid var(--linea); }
 .lectura figcaption { color: var(--secundario); margin-top: 7px; font-size: .85rem; }
 .lectura ul { padding-left: 20px; }
+
+.resumen-lab {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: start;
+    gap: 18px 32px;
+    margin-top: 16px;
+}
+.resumen-lab > div { flex: 1 1 270px; }
+.resumen-lab figure { width: min(100%, 165px); margin: 0; }

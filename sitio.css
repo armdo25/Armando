@@ -36,7 +36,7 @@ a:focus-visible { outline: 2px solid var(--verde); outline-offset: 4px; }
     font-size: .9rem;
 }
 .barra a { text-decoration: none; }
-.barra .firma { color: var(--texto); font-weight: bold; }
+.barra .firma { color: var(--texto); font-weight: 600; }
 .barra nav { display: flex; flex-wrap: wrap; gap: 20px; }
 .barra nav a { color: var(--secundario); }
 .barra nav a:hover, .barra nav [aria-current="page"] {
@@ -58,6 +58,10 @@ main { padding-block: 46px 60px; }
 h1, p { margin: 0; }
 h1 { font-size: clamp(2.1rem, 7vw, 3.15rem); line-height: 1.15; }
 h1 span { color: var(--verde); }
+.titulo-seccion {
+    font: 600 clamp(1.65rem, 4.2vw, 2.15rem)/1.2 Arial, Helvetica, sans-serif;
+    letter-spacing: normal;
+}
 .etiqueta + h1 { margin-top: 5px; }
 .introduccion { color: var(--secundario); margin-top: 10px; }
 .portada .introduccion { max-width: 420px; margin-inline: auto; }
