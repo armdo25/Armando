@@ -1,0 +1,10 @@
+.lectura > p:not(.etiqueta) { margin-top: 14px; }
+.lectura h2 { margin: 24px 0 5px; font-size: 1.2rem; }
+.lectura p, .lectura li { max-width: 65ch; }
+.lectura .entrada { border-bottom: 1px solid var(--linea); padding: 16px 0; }
+.lectura .entrada h2 { margin: 0 0 4px; }
+.lectura .entrada h2 span { color: var(--secundario); font-size: .85em; font-weight: normal; }
+.lectura figure { margin: 24px 0; width: min(100%, 310px); }
+.lectura figure img { display: block; width: 100%; height: auto; border: 1px solid var(--linea); }
+.lectura figcaption { color: var(--secundario); margin-top: 7px; font-size: .85rem; }
+.lectura ul { padding-left: 20px; }
