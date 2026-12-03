@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="es-MX">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Laboratorio 03 de Armando Ideas. Simulación de sensores IoT para un estacionamiento inteligente.">
+    <title>Lab 3 · Smart Parking | Armando Ideas</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="codigo.js" defer></script>
+</head>
+<body>
+    <header class="site-header">
+        <nav class="wrap navigation" aria-label="Navegación principal">
+            <a class="brand" href="../../index.html">Armando Villicaña Gallardo<span>.</span></a>
+            <div class="navigation-links">
+                <a href="../../index.html">Inicio</a>
+                <a class="active" href="../index.html">Laboratorios</a>
+                <a href="../../proyectos/index.html">Proyectos</a>
+            </div>
+        </nav>
+    </header>
+    <main class="wrap">
+        <header class="hero">
+            <p class="eyebrow">Lab 3 · Simulación IoT</p>
+            <h1>Smart Parking<span>.</span></h1>
+            <p class="intro">Estacionamiento inteligente inspirado en el Tec de Monterrey, campus Querétaro. Elige un día y una hora para explorar la ocupación simulada.</p>
+        </header>
+
+        <section class="dashboard" aria-label="Panel de ocupación">
+            <div class="controls">
+                <div class="filters" aria-label="Escenario simulado" role="group">
+                    <label>Día
+                        <select id="dia">
+                            <option value="lunes">Lunes</option>
+                            <option value="martes" selected>Martes</option>
+                            <option value="miercoles">Miércoles</option>
+                            <option value="jueves">Jueves</option>
+                            <option value="viernes">Viernes</option>
+                        </select>
+                    </label>
+                    <label>Hora
+                        <input type="time" id="hora-nativa" value="07:00" required>
+                    </label>
+                </div>
+                <div class="sensor-control">
+                    <span id="sensor-state">Sensores simulados activos</span>
+                    <button type="button" id="sensor-toggle">Pausar simulación</button>
+                </div>
+            </div>
+            <dl class="metrics">
+                <div><dt>Total de cajones</dt><dd id="total">—</dd></div>
+                <div><dt>Disponibles</dt><dd id="disponibles" class="available-value">—</dd></div>
+                <div><dt>Ocupados</dt><dd id="ocupados" class="occupied-value">—</dd></div>
+                <div><dt>Ocupación</dt><dd id="porcentaje">—</dd></div>
+            </dl>
+            <noscript><p>Activa JavaScript para generar y cambiar los estados de los cajones.</p></noscript>
+        </section>
+
+        <div class="parking-layout">
+            <section class="panel" aria-labelledby="mapa-title">
+                <h2 id="mapa-title">Mapa de cajones</h2>
+                <p>Toca un cajón para cambiar su estado.</p>
+                <ul class="legend">
+                    <li><span class="key available" aria-hidden="true"></span>Disponible</li>
+                    <li><span class="key occupied" aria-hidden="true"></span>Ocupado</li>
+                </ul>
+                <div class="cont-columnas" id="parking-map"></div>
+                <p id="event" class="event" role="status"></p>
+            </section>
+
+            <figure class="reference">
+                <img src="estacionamiento.webp" width="779" height="643" alt="Vista aérea del estacionamiento del Tec de Monterrey en Querétaro con el perímetro marcado en rojo.">
+                <figcaption>
+                    <strong>Estacionamiento de referencia</strong>
+                    <p>Fotografía de la consigna. El mapa interactivo representa las cinco filas de forma esquemática.</p>
+                </figcaption>
+            </figure>
+        </div>
+        <footer class="page-footer"><a href="../index.html">← Volver a Laboratorios</a></footer>
+    </main>
+</body>
+</html>
